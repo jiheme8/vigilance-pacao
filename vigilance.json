@@ -1,21 +1,14 @@
 {
   "date": "2026-11-28",
-  "updated": "2026-11-28T10:12+00:00",
+  "updated": "2026-11-28T18:50+00:00",
   "source": "Meteo-France via Opendatasoft",
   "departements": {
     "04": {
-      "niveau": "jaune",
+      "niveau": "vert",
       "nom": "Alpes-de-Haute-Provence",
-      "phenomenes": [
-        {
-          "phenomene": "Avalanches",
-          "niveau": "jaune",
-          "debut": "2026-11-28T05:00:00+00:00",
-          "fin": "2026-11-28T23:00:00+00:00"
-        }
-      ],
-      "debut": "2026-11-28T05:00:00+00:00",
-      "fin": "2026-11-28T23:00:00+00:00",
+      "phenomenes": [],
+      "debut": null,
+      "fin": null,
       "demain": {
         "niveau": "vert",
         "phenomenes": [],
@@ -24,45 +17,24 @@
       }
     },
     "05": {
-      "niveau": "jaune",
+      "niveau": "vert",
       "nom": "Hautes-Alpes",
-      "phenomenes": [
-        {
-          "phenomene": "Avalanches",
-          "niveau": "jaune",
-          "debut": "2026-11-28T05:00:00+00:00",
-          "fin": "2026-11-28T23:00:00+00:00"
-        }
-      ],
-      "debut": "2026-11-28T05:00:00+00:00",
-      "fin": "2026-11-28T23:00:00+00:00",
+      "phenomenes": [],
+      "debut": null,
+      "fin": null,
       "demain": {
-        "niveau": "jaune",
-        "phenomenes": [
-          {
-            "phenomene": "Avalanches",
-            "niveau": "jaune",
-            "debut": "2026-11-28T23:00:00+00:00",
-            "fin": "2026-11-29T23:00:00+00:00"
-          }
-        ],
-        "debut": "2026-11-28T23:00:00+00:00",
-        "fin": "2026-11-29T23:00:00+00:00"
+        "niveau": "vert",
+        "phenomenes": [],
+        "debut": null,
+        "fin": null
       }
     },
     "06": {
-      "niveau": "jaune",
+      "niveau": "vert",
       "nom": "Alpes-Maritimes",
-      "phenomenes": [
-        {
-          "phenomene": "Avalanches",
-          "niveau": "jaune",
-          "debut": "2026-11-28T05:00:00+00:00",
-          "fin": "2026-11-28T23:00:00+00:00"
-        }
-      ],
-      "debut": "2026-11-28T05:00:00+00:00",
-      "fin": "2026-11-28T23:00:00+00:00",
+      "phenomenes": [],
+      "debut": null,
+      "fin": null,
       "demain": {
         "niveau": "vert",
         "phenomenes": [],
