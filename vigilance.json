@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated": "2026-12-17T02:15+00:00",
+  "updated": "2026-12-17T09:37+00:00",
   "source": "Meteo-France via Opendatasoft",
   "departements": {
     "04": {
@@ -10,10 +10,23 @@
       "debut": null,
       "fin": null,
       "demain": {
-        "niveau": "vert",
-        "phenomenes": [],
-        "debut": null,
-        "fin": null
+        "niveau": "jaune",
+        "phenomenes": [
+          {
+            "phenomene": "Avalanches",
+            "niveau": "jaune",
+            "debut": "2026-12-17T23:00:00+00:00",
+            "fin": "2026-12-18T23:00:00+00:00"
+          },
+          {
+            "phenomene": "Neige-verglas",
+            "niveau": "jaune",
+            "debut": "2026-12-17T23:00:00+00:00",
+            "fin": "2026-12-18T23:00:00+00:00"
+          }
+        ],
+        "debut": "2026-12-17T23:00:00+00:00",
+        "fin": "2026-12-18T23:00:00+00:00"
       }
     },
     "05": {
@@ -23,10 +36,23 @@
       "debut": null,
       "fin": null,
       "demain": {
-        "niveau": "vert",
-        "phenomenes": [],
-        "debut": null,
-        "fin": null
+        "niveau": "jaune",
+        "phenomenes": [
+          {
+            "phenomene": "Avalanches",
+            "niveau": "jaune",
+            "debut": "2026-12-17T23:00:00+00:00",
+            "fin": "2026-12-18T23:00:00+00:00"
+          },
+          {
+            "phenomene": "Neige-verglas",
+            "niveau": "jaune",
+            "debut": "2026-12-17T23:00:00+00:00",
+            "fin": "2026-12-18T23:00:00+00:00"
+          }
+        ],
+        "debut": "2026-12-17T23:00:00+00:00",
+        "fin": "2026-12-18T23:00:00+00:00"
       }
     },
     "06": {
@@ -36,56 +62,94 @@
       "debut": null,
       "fin": null,
       "demain": {
+        "niveau": "jaune",
+        "phenomenes": [
+          {
+            "phenomene": "Pluie-inondation",
+            "niveau": "jaune",
+            "debut": "2026-12-17T23:00:00+00:00",
+            "fin": "2026-12-18T08:00:00+00:00"
+          },
+          {
+            "phenomene": "Avalanches",
+            "niveau": "jaune",
+            "debut": "2026-12-17T23:00:00+00:00",
+            "fin": "2026-12-18T23:00:00+00:00"
+          },
+          {
+            "phenomene": "Orages",
+            "niveau": "jaune",
+            "debut": "2026-12-17T23:00:00+00:00",
+            "fin": "2026-12-18T08:00:00+00:00"
+          },
+          {
+            "phenomene": "Neige-verglas",
+            "niveau": "jaune",
+            "debut": "2026-12-17T23:00:00+00:00",
+            "fin": "2026-12-18T23:00:00+00:00"
+          }
+        ],
+        "debut": "2026-12-17T23:00:00+00:00",
+        "fin": "2026-12-18T23:00:00+00:00"
+      }
+    },
+    "13": {
+      "niveau": "jaune",
+      "nom": "Bouches-du-Rhone",
+      "phenomenes": [
+        {
+          "phenomene": "Orages",
+          "niveau": "jaune",
+          "debut": "2026-12-17T20:00:00+00:00",
+          "fin": "2026-12-17T23:00:00+00:00"
+        }
+      ],
+      "debut": "2026-12-17T20:00:00+00:00",
+      "fin": "2026-12-17T23:00:00+00:00",
+      "demain": {
         "niveau": "vert",
         "phenomenes": [],
         "debut": null,
         "fin": null
       }
     },
-    "13": {
-      "niveau": "vert",
-      "nom": "Bouches-du-Rhone",
-      "phenomenes": [],
-      "debut": null,
-      "fin": null,
-      "demain": {
-        "niveau": "jaune",
-        "phenomenes": [
-          {
-            "phenomene": "Orages",
-            "niveau": "jaune",
-            "debut": "2026-12-17T20:00:00+00:00",
-            "fin": "2026-12-17T23:00:00+00:00"
-          }
-        ],
-        "debut": "2026-12-17T20:00:00+00:00",
-        "fin": "2026-12-17T23:00:00+00:00"
-      }
-    },
     "83": {
-      "niveau": "vert",
+      "niveau": "jaune",
       "nom": "Var",
-      "phenomenes": [],
-      "debut": null,
-      "fin": null,
+      "phenomenes": [
+        {
+          "phenomene": "Orages",
+          "niveau": "jaune",
+          "debut": "2026-12-17T20:00:00+00:00",
+          "fin": "2026-12-17T23:00:00+00:00"
+        },
+        {
+          "phenomene": "Pluie-inondation",
+          "niveau": "jaune",
+          "debut": "2026-12-17T18:00:00+00:00",
+          "fin": "2026-12-17T23:00:00+00:00"
+        }
+      ],
+      "debut": "2026-12-17T18:00:00+00:00",
+      "fin": "2026-12-17T23:00:00+00:00",
       "demain": {
         "niveau": "jaune",
         "phenomenes": [
           {
             "phenomene": "Orages",
             "niveau": "jaune",
-            "debut": "2026-12-17T20:00:00+00:00",
-            "fin": "2026-12-17T23:00:00+00:00"
+            "debut": "2026-12-17T23:00:00+00:00",
+            "fin": "2026-12-18T06:00:00+00:00"
           },
           {
             "phenomene": "Pluie-inondation",
             "niveau": "jaune",
-            "debut": "2026-12-17T18:00:00+00:00",
-            "fin": "2026-12-17T23:00:00+00:00"
+            "debut": "2026-12-17T23:00:00+00:00",
+            "fin": "2026-12-18T06:00:00+00:00"
           }
         ],
-        "debut": "2026-12-17T18:00:00+00:00",
-        "fin": "2026-12-17T23:00:00+00:00"
+        "debut": "2026-12-17T23:00:00+00:00",
+        "fin": "2026-12-18T06:00:00+00:00"
       }
     },
     "84": {
@@ -115,29 +179,29 @@
       }
     },
     "11": {
-      "niveau": "vert",
+      "niveau": "jaune",
       "nom": "Aude",
-      "phenomenes": [],
-      "debut": null,
-      "fin": null,
+      "phenomenes": [
+        {
+          "phenomene": "Orages",
+          "niveau": "jaune",
+          "debut": "2026-12-17T17:00:00+00:00",
+          "fin": "2026-12-17T23:00:00+00:00"
+        },
+        {
+          "phenomene": "Pluie-inondation",
+          "niveau": "jaune",
+          "debut": "2026-12-17T17:00:00+00:00",
+          "fin": "2026-12-17T23:00:00+00:00"
+        }
+      ],
+      "debut": "2026-12-17T17:00:00+00:00",
+      "fin": "2026-12-17T23:00:00+00:00",
       "demain": {
-        "niveau": "jaune",
-        "phenomenes": [
-          {
-            "phenomene": "Orages",
-            "niveau": "jaune",
-            "debut": "2026-12-17T17:00:00+00:00",
-            "fin": "2026-12-17T23:00:00+00:00"
-          },
-          {
-            "phenomene": "Pluie-inondation",
-            "niveau": "jaune",
-            "debut": "2026-12-17T17:00:00+00:00",
-            "fin": "2026-12-17T23:00:00+00:00"
-          }
-        ],
-        "debut": "2026-12-17T17:00:00+00:00",
-        "fin": "2026-12-17T23:00:00+00:00"
+        "niveau": "vert",
+        "phenomenes": [],
+        "debut": null,
+        "fin": null
       }
     },
     "12": {
@@ -154,29 +218,29 @@
       }
     },
     "30": {
-      "niveau": "vert",
+      "niveau": "jaune",
       "nom": "Gard",
-      "phenomenes": [],
-      "debut": null,
-      "fin": null,
+      "phenomenes": [
+        {
+          "phenomene": "Pluie-inondation",
+          "niveau": "jaune",
+          "debut": "2026-12-17T15:00:00+00:00",
+          "fin": "2026-12-17T23:00:00+00:00"
+        },
+        {
+          "phenomene": "Orages",
+          "niveau": "jaune",
+          "debut": "2026-12-17T18:00:00+00:00",
+          "fin": "2026-12-17T23:00:00+00:00"
+        }
+      ],
+      "debut": "2026-12-17T15:00:00+00:00",
+      "fin": "2026-12-17T23:00:00+00:00",
       "demain": {
-        "niveau": "jaune",
-        "phenomenes": [
-          {
-            "phenomene": "Pluie-inondation",
-            "niveau": "jaune",
-            "debut": "2026-12-17T15:00:00+00:00",
-            "fin": "2026-12-17T23:00:00+00:00"
-          },
-          {
-            "phenomene": "Orages",
-            "niveau": "jaune",
-            "debut": "2026-12-17T18:00:00+00:00",
-            "fin": "2026-12-17T23:00:00+00:00"
-          }
-        ],
-        "debut": "2026-12-17T15:00:00+00:00",
-        "fin": "2026-12-17T23:00:00+00:00"
+        "niveau": "vert",
+        "phenomenes": [],
+        "debut": null,
+        "fin": null
       }
     },
     "31": {
@@ -206,29 +270,29 @@
       }
     },
     "34": {
-      "niveau": "vert",
+      "niveau": "jaune",
       "nom": "Herault",
-      "phenomenes": [],
-      "debut": null,
-      "fin": null,
+      "phenomenes": [
+        {
+          "phenomene": "Pluie-inondation",
+          "niveau": "jaune",
+          "debut": "2026-12-17T17:00:00+00:00",
+          "fin": "2026-12-17T23:00:00+00:00"
+        },
+        {
+          "phenomene": "Orages",
+          "niveau": "jaune",
+          "debut": "2026-12-17T18:00:00+00:00",
+          "fin": "2026-12-17T23:00:00+00:00"
+        }
+      ],
+      "debut": "2026-12-17T17:00:00+00:00",
+      "fin": "2026-12-17T23:00:00+00:00",
       "demain": {
-        "niveau": "jaune",
-        "phenomenes": [
-          {
-            "phenomene": "Pluie-inondation",
-            "niveau": "jaune",
-            "debut": "2026-12-17T17:00:00+00:00",
-            "fin": "2026-12-17T23:00:00+00:00"
-          },
-          {
-            "phenomene": "Orages",
-            "niveau": "jaune",
-            "debut": "2026-12-17T18:00:00+00:00",
-            "fin": "2026-12-17T23:00:00+00:00"
-          }
-        ],
-        "debut": "2026-12-17T17:00:00+00:00",
-        "fin": "2026-12-17T23:00:00+00:00"
+        "niveau": "vert",
+        "phenomenes": [],
+        "debut": null,
+        "fin": null
       }
     },
     "46": {
@@ -245,23 +309,23 @@
       }
     },
     "48": {
-      "niveau": "vert",
+      "niveau": "jaune",
       "nom": "Lozere",
-      "phenomenes": [],
-      "debut": null,
-      "fin": null,
+      "phenomenes": [
+        {
+          "phenomene": "Pluie-inondation",
+          "niveau": "jaune",
+          "debut": "2026-12-17T09:00:00+00:00",
+          "fin": "2026-12-17T23:00:00+00:00"
+        }
+      ],
+      "debut": "2026-12-17T09:00:00+00:00",
+      "fin": "2026-12-17T23:00:00+00:00",
       "demain": {
-        "niveau": "jaune",
-        "phenomenes": [
-          {
-            "phenomene": "Pluie-inondation",
-            "niveau": "jaune",
-            "debut": "2026-12-17T09:00:00+00:00",
-            "fin": "2026-12-17T23:00:00+00:00"
-          }
-        ],
-        "debut": "2026-12-17T09:00:00+00:00",
-        "fin": "2026-12-17T23:00:00+00:00"
+        "niveau": "vert",
+        "phenomenes": [],
+        "debut": null,
+        "fin": null
       }
     },
     "65": {
@@ -278,23 +342,30 @@
       }
     },
     "66": {
-      "niveau": "vert",
+      "niveau": "jaune",
       "nom": "Pyrenees-Orientales",
-      "phenomenes": [],
-      "debut": null,
-      "fin": null,
+      "phenomenes": [
+        {
+          "phenomene": "Orages",
+          "niveau": "jaune",
+          "debut": "2026-12-17T17:00:00+00:00",
+          "fin": "2026-12-17T23:00:00+00:00"
+        }
+      ],
+      "debut": "2026-12-17T17:00:00+00:00",
+      "fin": "2026-12-17T23:00:00+00:00",
       "demain": {
         "niveau": "jaune",
         "phenomenes": [
           {
-            "phenomene": "Orages",
+            "phenomene": "Avalanches",
             "niveau": "jaune",
-            "debut": "2026-12-17T17:00:00+00:00",
-            "fin": "2026-12-17T23:00:00+00:00"
+            "debut": "2026-12-17T23:00:00+00:00",
+            "fin": "2026-12-18T23:00:00+00:00"
           }
         ],
-        "debut": "2026-12-17T17:00:00+00:00",
-        "fin": "2026-12-17T23:00:00+00:00"
+        "debut": "2026-12-17T23:00:00+00:00",
+        "fin": "2026-12-18T23:00:00+00:00"
       }
     },
     "81": {
