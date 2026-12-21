@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated": "2026-12-21T14:56+00:00",
+  "updated": "2026-12-21T22:30+00:00",
   "source": "Meteo-France via Opendatasoft",
   "departements": {
     "04": {
@@ -20,13 +20,13 @@
         "niveau": "jaune",
         "phenomenes": [
           {
-            "phenomene": "Neige-verglas",
+            "phenomene": "Avalanches",
             "niveau": "jaune",
             "debut": "2026-12-17T23:00:00+00:00",
             "fin": "2026-12-18T23:00:00+00:00"
           },
           {
-            "phenomene": "Avalanches",
+            "phenomene": "Neige-verglas",
             "niveau": "jaune",
             "debut": "2026-12-17T23:00:00+00:00",
             "fin": "2026-12-18T23:00:00+00:00"
@@ -80,19 +80,13 @@
         "niveau": "jaune",
         "phenomenes": [
           {
-            "phenomene": "Neige-verglas",
-            "niveau": "jaune",
-            "debut": "2026-12-17T23:00:00+00:00",
-            "fin": "2026-12-18T23:00:00+00:00"
-          },
-          {
             "phenomene": "Pluie-inondation",
             "niveau": "jaune",
             "debut": "2026-12-17T23:00:00+00:00",
             "fin": "2026-12-18T08:00:00+00:00"
           },
           {
-            "phenomene": "Avalanches",
+            "phenomene": "Neige-verglas",
             "niveau": "jaune",
             "debut": "2026-12-17T23:00:00+00:00",
             "fin": "2026-12-18T23:00:00+00:00"
@@ -102,6 +96,12 @@
             "niveau": "jaune",
             "debut": "2026-12-17T23:00:00+00:00",
             "fin": "2026-12-18T08:00:00+00:00"
+          },
+          {
+            "phenomene": "Avalanches",
+            "niveau": "jaune",
+            "debut": "2026-12-17T23:00:00+00:00",
+            "fin": "2026-12-18T23:00:00+00:00"
           }
         ],
         "debut": "2026-12-17T23:00:00+00:00",
@@ -151,13 +151,13 @@
         "niveau": "jaune",
         "phenomenes": [
           {
-            "phenomene": "Pluie-inondation",
+            "phenomene": "Orages",
             "niveau": "jaune",
             "debut": "2026-12-17T23:00:00+00:00",
             "fin": "2026-12-18T06:00:00+00:00"
           },
           {
-            "phenomene": "Orages",
+            "phenomene": "Pluie-inondation",
             "niveau": "jaune",
             "debut": "2026-12-17T23:00:00+00:00",
             "fin": "2026-12-18T06:00:00+00:00"
@@ -289,15 +289,15 @@
       "nom": "Herault",
       "phenomenes": [
         {
-          "phenomene": "Orages",
-          "niveau": "jaune",
-          "debut": "2026-12-17T18:00:00+00:00",
-          "fin": "2026-12-17T23:00:00+00:00"
-        },
-        {
           "phenomene": "Pluie-inondation",
           "niveau": "jaune",
           "debut": "2026-12-17T17:00:00+00:00",
+          "fin": "2026-12-17T23:00:00+00:00"
+        },
+        {
+          "phenomene": "Orages",
+          "niveau": "jaune",
+          "debut": "2026-12-17T18:00:00+00:00",
           "fin": "2026-12-17T23:00:00+00:00"
         }
       ],
